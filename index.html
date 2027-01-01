@@ -259,9 +259,22 @@ const GROUPS = [
       { name: 'web服务',      desc: '高速下载中心的网页服务程序', status: 'partial' },
       { name: '高速下载中心', desc: '追光工具箱部分服务也用这个', status: 'partial' },
       { name: '追光祈愿API',  desc: '追光祈愿核心服务的接入点',   status: 'warn' },
-      { name: '追光祈愿服务', desc: '',                           status: 'ok'   },
+      { name: '追光祈愿服务', desc: '',                          status: 'ok'  },
       { name: '追光通讯API',  desc: '追光通讯系统服务的接入点',   status: 'ok' },
-      { name: '追光通讯服务', desc: '',                           status: 'ok'   }
+      { name: '追光通讯服务', desc: '',                          status: 'ok' },
+      {
+        name: 'IPv4转发系统',
+        desc: '几乎所有服务的IPv4流量都需要经过本系统',
+        status: 'partial',
+        open: true,
+        children: [
+          { name: '高速下载中心 IPv4服务',   desc: '', status: 'notrun' },
+          { name: '追光工具箱 IPv4服务',     desc: '', status: 'notrun' },
+          { name: '追光通讯 IPv4服务',       desc: '', status: 'notrun' },
+          { name: 'Minecraft IPv4服务',     desc: '', status: 'down' },
+          { name: 'Terraria IPv4服务',      desc: '', status: 'down' }
+        ]
+      }
     ]
   },
   {
